@@ -1,0 +1,57 @@
+{
+  "window": "0529-AM",
+  "updated": "2026-05-28T19:30:00Z",
+  "gh_stars_snapshot": {
+    "SkillOpt": {"repo": "microsoft/SkillOpt", "stars": 1924, "rate": "~300+/day", "note": "explosive growth"},
+    "Cambrian": {"repo": "cambrian-mllm/Cambrian", "stars": 2001, "rate": "plateau", "note": "Cambrian-1 official"},
+    "PiD": {"repo": "nv-tlabs/PiD", "stars": 407, "rate": "~40/day", "note": "latent diffusion"},
+    "CheetahClaws": {"repo": "SafeRL-Lab/CheetahClaws", "stars": 693, "rate": "flat", "note": "safe RL"},
+    "AnyFlow": {"repo": "NVlabs/AnyFlow", "stars": 347, "rate": "flat", "note": "video diffusion"},
+    "OmniVerifier": {"repo": "Cominclip/OmniVerifier", "stars": 60, "rate": "fresh (pushed 2026-05-28)", "note": "ICLR26 Oral + ICML26"}
+  },
+  "removed": [
+    {"repo": "GatedDeltaNet/GatedDeltaNet-v1", "note": "REPO_GONE - user Li-Chengyang deleted"},
+    {"repo": "GatedDeltaNet/GatedDeltaNet-v2", "note": "REPO_GONE - user Li-Chengyang deleted"}
+  ],
+  "arxiv_may28_candidates": [
+    {
+      "arxiv": "2605.28805",
+      "title": "OmniVerifier-M1: Multimodal Meta-Verifier with Explicit Structured Recalibration",
+      "github": "Cominclip/OmniVerifier",
+      "stars": 60,
+      "verdict": "PENDING_SCALPEL",
+      "note": "ICLR 2026 Oral + ICML 2026, fresh (pushed 2026-05-28)"
+    },
+    {
+      "arxiv": "2605.28807",
+      "title": "Calibrating Conservatism for Scalable Oversight",
+      "github": "NOT_FOUND",
+      "verdict": "PENDING_SCALPEL"
+    },
+    {
+      "arxiv": "2605.28791",
+      "title": "Skill-Conditioned Gated Self-Distillation for LLM Reasoning",
+      "github": "NOT_FOUND",
+      "verdict": "PENDING_SCALPEL"
+    },
+    {
+      "arxiv": "2605.28775",
+      "title": "Learn from Weaknesses: Automated Domain Specialization for Small Computer-Use Agents",
+      "github": "NOT_FOUND",
+      "verdict": "PENDING_SCALPEL"
+    },
+    {
+      "arxiv": "2605.28773",
+      "title": "Rethinking Memory as Continuously Evolving Connectivity",
+      "github": "NOT_FOUND",
+      "verdict": "PENDING_SCALPEL"
+    }
+  ],
+  "active_standouts_60day": [
+    {"repo": "microsoft/SkillOpt", "stars": 1924, "status": "active"},
+    {"repo": "cambrian-mllm/Cambrian", "stars": 2001, "status": "active"},
+    {"repo": "nv-tlabs/PiD", "stars": 407, "status": "active"},
+    {"repo": "SafeRL-Lab/CheetahClaws", "stars": 693, "status": "active"},
+    {"repo": "NVlabs/AnyFlow", "stars": 347, "status": "active"}
+  ]
+}
