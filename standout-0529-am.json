@@ -19,8 +19,8 @@
       "title": "OmniVerifier-M1: Multimodal Meta-Verifier with Explicit Structured Recalibration",
       "github": "Cominclip/OmniVerifier",
       "stars": 60,
-      "verdict": "PENDING_SCALPEL",
-      "note": "ICLR 2026 Oral + ICML 2026, fresh (pushed 2026-05-28)"
+      "verdict": "INCLUDE",
+      "note": "ICLR 2026 Oral + ICML 2026, fresh (pushed 2026-05-28), Scalpel INCLUDE"
     },
     {
       "arxiv": "2605.28807",
